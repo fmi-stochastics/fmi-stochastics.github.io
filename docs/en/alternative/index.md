@@ -5,6 +5,6 @@ search:
 
 # Probability and Statistics
 
-Alternative exercises for 2026/2027: combinatorics, conditional probability and Bayes' rule, discrete distributions, dependence, sums, and generating functions.
+The 2026/2027 edition contains 236 problems across 15 weeks. These include one independent research task per week.
 
 [Open the exercises (PDF)](exercises.pdf){ .md-button .md-button--primary }
